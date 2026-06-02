@@ -1,0 +1,52 @@
+{
+  "workflow": {
+    "editor": "Prism",
+    "version_control": "local Git",
+    "compiler": "local IEEE LaTeX via scripts/compile_paper.ps1",
+    "remote_backup": "optional GitHub, GitLab, Gitee, or another normal Git remote"
+  },
+  "main_track": {
+    "field": "computer vision multimodal large language models",
+    "paper_type": "application-oriented empirical study",
+    "draft_template": "IEEEtran",
+    "topic": "low-cost evaluation and prompt enhancement for medical visual question answering",
+    "core_question": "How far can open-source multimodal large language models go on medical VQA under limited compute, and can simple prompt enhancement improve reliability?",
+    "models": [
+      "Qwen2.5-VL",
+      "InternVL3 or InternVL3.5",
+      "LLaVA-OneVision"
+    ],
+    "optional_models": [
+      "MiniCPM-V",
+      "Phi Vision",
+      "Gemma Vision"
+    ],
+    "primary_datasets": [
+      "SLAKE",
+      "VQA-RAD",
+      "PathVQA"
+    ],
+    "backup_datasets": [
+      "PMC-VQA",
+      "MIMIC-CXR-VQA",
+      "Kvasir-VQA-x1"
+    ],
+    "minimum_completion": {
+      "datasets": 2,
+      "models": 3,
+      "ablation_groups": 1,
+      "error_analysis": true
+    }
+  },
+  "secondary_track": {
+    "field": "search recommendation advertising",
+    "start_condition": "start only after the CV workflow is compiled, tested, and repeatable",
+    "candidate_topics": [
+      "multimodal product representation for recommendation",
+      "CTR prediction with image-text enrichment",
+      "search ranking with visual-language relevance features",
+      "cold-start recommendation with multimodal representations"
+    ]
+  }
+}
+

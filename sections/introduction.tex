@@ -1,0 +1,20 @@
+\section{Introduction}
+
+Multimodal large language models have recently become a practical interface for visual understanding tasks, including image captioning, chart interpretation, document understanding, and visual question answering.
+Open-source models such as Qwen2.5-VL~\cite{bai2025qwen25vl}, InternVL3~\cite{zhu2025internvl3}, and LLaVA-OneVision~\cite{li2024llavaonevision} make it possible to evaluate advanced vision-language capabilities without training a large foundation model from scratch.
+
+Medical visual question answering is a useful stress test for these systems because it requires both visual grounding and domain-sensitive language reasoning.
+Existing datasets such as VQA-RAD~\cite{lau2018vqarad}, SLAKE~\cite{liu2021slake}, and PathVQA~\cite{he2020pathvqa} provide public benchmarks for studying this problem.
+However, many practical users cannot afford large-scale fine-tuning or expensive proprietary model evaluation.
+This creates a need for a lightweight, reproducible workflow that measures what open-source multimodal models can do under limited resources.
+
+This paper therefore focuses on an application-oriented question: how far can current open-source multimodal large language models go on medical visual question answering when only low-cost prompting and controlled evaluation are used?
+The intended contributions are:
+
+\begin{itemize}
+  \item a reproducible evaluation workflow for multiple open-source multimodal models on public medical VQA datasets;
+  \item a prompt enhancement strategy that can be tested without model training;
+  \item a comparison of model behavior across datasets, question types, and answer formats;
+  \item an error analysis that identifies common failure patterns and practical limitations.
+\end{itemize}
+

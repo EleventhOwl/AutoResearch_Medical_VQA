@@ -1,0 +1,42 @@
+\section{Experiments}
+
+\subsection{Datasets}
+
+The planned datasets are VQA-RAD, SLAKE, and PathVQA.
+The first implementation milestone is to run at least two of them with the same evaluation script.
+
+\subsection{Models}
+
+The planned open-source model set includes Qwen2.5-VL, InternVL3 or InternVL3.5, and LLaVA-OneVision.
+If local GPU memory is insufficient, smaller checkpoints, quantized inference, or API-based reproducibility notes may be used.
+
+\subsection{Main Results}
+
+Table~\ref{tab:planned-results} is a placeholder for verified results.
+The table must not be filled with estimated or invented numbers.
+
+\begin{table}[htbp]
+\centering
+\caption{Planned result table. Replace TODO cells only after verified experiments.}
+\label{tab:planned-results}
+\begin{tabular}{lccc}
+\toprule
+Model & Dataset & Baseline & Enhanced Prompt \\
+\midrule
+Qwen2.5-VL & TODO & TODO & TODO \\
+InternVL & TODO & TODO & TODO \\
+LLaVA-OneVision & TODO & TODO & TODO \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Ablation Study}
+
+The planned ablation compares the baseline prompt, the enhanced prompt, and each individual prompt constraint.
+This section should be completed only after all prompt variants are evaluated on the same data split.
+
+\subsection{Qualitative Analysis}
+
+Qualitative examples should include both successful cases and failures.
+Each example must include the dataset source, question, reference answer, model answer, and a short human-checked explanation.
+

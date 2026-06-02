@@ -1,0 +1,32 @@
+\section{Method}
+
+\subsection{Workflow Overview}
+
+The proposed workflow evaluates each multimodal model under the same input, prompt, and answer-normalization protocol.
+Each sample contains an image, a question, a reference answer, and optional metadata such as dataset name or question category.
+The model receives the image and a prompt template, then produces a text answer.
+The output is normalized before metric calculation.
+
+\subsection{Prompt Enhancement}
+
+The baseline prompt asks the model to answer the medical visual question directly and concisely.
+The enhanced prompt adds three constraints:
+
+\begin{enumerate}
+  \item inspect the image evidence before answering;
+  \item avoid unsupported diagnostic certainty;
+  \item return the final answer in a short normalized form.
+\end{enumerate}
+
+The prompt enhancement is intentionally lightweight. It does not require model fine-tuning, additional training data, or modification of model weights.
+
+\subsection{Evaluation Metrics}
+
+The planned metrics include exact match, relaxed accuracy, and answer-type accuracy.
+For open-ended answers, additional semantic matching may be considered, but any semantic scorer must be reported clearly and verified separately.
+
+\subsection{Error Analysis}
+
+Predicted answers will be grouped into failure categories such as visual misrecognition, medical terminology mismatch, overconfident unsupported answer, incomplete answer, and answer-format mismatch.
+Representative examples will be shown only after experiments are run and manually checked.
+
